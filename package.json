@@ -1,0 +1,15 @@
+{
+  "name": "builder-dev-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Minimal dev server to unblock preview",
+  "main": "server.js",
+  "license": "MIT",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
